@@ -26,7 +26,7 @@
   },
   "com.animeblad.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "The Promised Neverland HD",
    "category": "anime",
@@ -58,7 +58,7 @@
   },
   "com.animerebe.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Reincarnated Slime Wallpapers",
    "category": "anime",
@@ -82,7 +82,7 @@
   },
   "com.animespir.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Anime Spirit Wallpapers 4K",
    "category": "anime",
@@ -114,7 +114,7 @@
   },
   "com.baskepro.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": true,
    "app_name": "Basketball Pro Wallpapers 4K",
    "category": "nba",
@@ -498,7 +498,7 @@
   },
   "com.heroblaz.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Hero Blaze Wallpapers 4K",
    "category": "superheroes",
@@ -522,7 +522,7 @@
   },
   "com.herorise.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Superman Wallpaper HD",
    "category": "superheroes",
@@ -554,7 +554,7 @@
   },
   "com.herovaul.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Wolverine Wallpaper HD",
    "category": "superheroes",
@@ -570,7 +570,7 @@
   },
   "com.hoopsstar.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Shai Gilgeous-Alexander HD",
    "category": "nba",
@@ -586,7 +586,7 @@
   },
   "com.idolcrew.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "New Jeans Wallpaper HD",
    "category": "kpop",
@@ -770,7 +770,7 @@
   },
   "com.movienigh.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Dune Wallpaper HD",
    "category": "movies",
@@ -786,7 +786,7 @@
   },
   "com.naturscen.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Earth Wallpaper HD",
    "category": "nature",
@@ -794,7 +794,7 @@
   },
   "com.neonabst.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Minimalist Wallpaper HD",
    "category": "abstract",
@@ -978,7 +978,7 @@
   },
   "com.slamcham.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Seth Rollins Wallpaper HD",
    "category": "wrestlers",
@@ -1034,7 +1034,7 @@
   },
   "com.stadifoot.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Neymar Jr Wallpaper HD",
    "category": "footballers",
@@ -1138,7 +1138,7 @@
   },
   "com.urbanhero.hd": {
    "base_url": "https://pinakiwallpapers.ycity.in",
-   "is_live": true,
+   "is_live": false,
    "is_multi_sub": false,
    "app_name": "Dr Strange Wallpaper HD",
    "category": "superheroes",
@@ -10721,5 +10721,5 @@
    "flavor": "ganesh"
   }
  },
- "version": 15
+ "version": 16
 }
